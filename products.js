@@ -1,4 +1,4 @@
-windows.PRODUCTS =[];
+window.PRODUCTS =[];
 window.PRODUCTS = [
   {
     "id": "1",
