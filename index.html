@@ -154,8 +154,8 @@ footer{border-top:1px solid var(--line);padding:30px 5vw;color:var(--m);display:
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="in"><div id="mv"></div><div class="t"><small id="mc" style="color:var(--m)"></small><h2 id="mt"></h2><p class="sub" id="md"></p><p><b id="mp" style="font-size:1.4rem;color:var(--a2)"></b></p><p style="color:var(--m)" id="mm"></p><br><button class="btn" id="ma">Add to cart</button> <button class="btn g" id="mx">Close</button></div></div></div>
 
 <script src="products.js"></script>
-<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
-<script type="module"> <!-- LightWidget WIDGET --><script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="https://cdn.lightwidget.com/widgets/7228355b33b75576acd7edb965ab0ac6.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script> <!-- LightWidget WIDGET --><script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="https://cdn.lightwidget.com/widgets/7228355b33b75576acd7edb965ab0ac6.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
+<script type="module"> 
 const $=id=>document.getElementById(id),P=window.PRODUCTS,R=n=>'\u20B9'+n.toLocaleString('en-IN');
 const S={address:$('sa').textContent,hours:$('sh').textContent,phone:$('sp').textContent,...window.STORE};
 S.whatsapp ||= S.phone.replace(/\D/g,'');
