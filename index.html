@@ -303,6 +303,6 @@ $('co').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),t=totals(
  const id='F3D'+Date.now().toString().slice(-6);
  const msg=`New order ${id}\nName: ${f.get('n')}\nPhone: ${f.get('p')}\n${pk?'Store pickup':'Delivery to: '+f.get('a')}\nPayment: ${f.get('pay')}\n\n${lines}\nDelivery: ${deliveryText(t.sh)}\nTotal: ${R(t.gt)}${t.sh==null?' + delivery':''}`;
  window.open(`https://wa.me/${S.whatsapp}?text=`+encodeURIComponent(msg));cart=[];save();$('bk').click();$('cart').classList.remove('open');toast('Order sent! Check WhatsApp')};
-$('cf'). <!-- LightWidget WIDGET --><script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="https://cdn.lightwidget.com/widgets/7228355b33b75576acd7edb965ab0ac6.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+$('cf').<iframe src="https://cdn.lightwidget.com/widgets/7228355b33b75576acd7edb965ab0ac6.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
 <script src="products.js"
 </script></body></html>
