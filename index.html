@@ -299,6 +299,6 @@ $('co').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),t=totals(
  if(!pk&&!f.get('a').trim())return toast('Please enter delivery address');
  const lines=cart.map(i=>{const p=P.find(x=>x.id===i.id);return`- ${p.name} x${i.q} = ${R(p.price*i.q)}`}).join('\n');
  const id='F3D'+Date.now().toString().slice(-6);
- const msg=`New order ${id}\nName: ${f.get('n')}\nPhone: ${f.get('p')}\n${pk?'Store pickup':'Delivery to: '+f.get('a')}\nPayment: ${f.get('pay')}\n\n${lines}\nDelivery: ${deliveryText(t.sh)}\nTotal: ${R(t.gt)}${t.sh==null?' + delivery':''}`;
+ const msg=`New order ${id}\nName: ${f.get('n')}\nPhone: ${f.get('p')}\nDelivery to: ${f.get('a')}\nPayment: ${f.get('pay')}\n\n${lines}\nDelivery: ${deliveryText(t.sh)}\nTotal: ${R(t.gt)}${t.sh==null?' + delivery':''}`;
  window.open(`https://wa.me/${S.whatsapp}?text=`+encodeURIComponent(msg));cart=[];save();$('bk').click();$('cart').classList.remove('open');toast('Order sent! Check WhatsApp')};
 
