@@ -1,51 +1,11 @@
-window.PRODUCTS =[];
 window.PRODUCTS = [
-  {
-    "id": "1",
-    "name": "Custom 3D Keychains",
-    "category": "Accessories",
-    "description": "Personalized 3D-printed keychains tailored with custom names, logos, or unique designs using durable filament.",
-    "price": "₹199",
-    "features": ["Personalized Design", "Lightweight & Durable", "Custom Colors"]
-  },
-  {
-    "id": "2",
-    "name": "Geometric Wall Decor",
-    "category": "Home Decor",
-    "description": "Modern, lightweight geometric wall art designed to elevate your living room or office aesthetic.",
-    "price": "₹899",
-    "features": ["Modern Aesthetics", "Easy Mount", "Custom Sizes"]
-  },
-  {
-    "id": "3",
-    "name": "Ambient Wall Lamps",
-    "category": "Lighting",
-    "description": "Minimalist 3D-printed wall lamps that diffuse warm, ambient light for a cozy atmosphere.",
-    "price": "₹1,499",
-    "features": ["Warm Lighting", "Eco-friendly Material", "Minimalist Design"]
-  },
-  {
-    "id": "4",
-    "name": "Custom LED Lamps",
-    "category": "Lighting",
-    "description": "Bespoke LED lamps crafted with 3D-printed shades, perfect for desks, bedside tables, or gifting.",
-    "price": "₹1,799",
-    "features": ["LED Included", "Custom Text/Logo", "Durable Build"]
-  },
-  {
-    "id": "5",
-    "name": "Customized Nameplates",
-    "category": "Corporate & Home",
-    "description": "Multi-color or dual-tone 3D-printed nameplates for homes, offices, and studios with a professional finish.",
-    "price": "₹699",
-    "features": ["Weather Resistant", "Custom Typography", "Mounting Options"]
-  },
-  {
-    "id": "6",
-    "name": "Professional Doctor Nameplates",
-    "category": "Medical & Corporate",
-    "description": "Clean, authoritative, and customized 3D nameplates designed specifically for clinics, doctors, and specialists.",
-    "price": "₹799",
-    "features": ["Professional Look", "Clear Lettering", "High Durability"]
-  }
+{id:"keychains",name:"Personalised 3D Name Keychains",cat:"Customized Products",subcat:"Keychains & Gifts",desc:"Custom name and logo keychains made to order. Share the spelling, preferred colours and quantity when you enquire.",price:50,mat:"PLA",stock:null,badge:"Personalised",img:"images/personalized-name-keychains.jpg",features:["Custom names or logos","Colour options on request","Retail reference: ₹50 each"]},
+{id:"doctor-pen-holder",name:"Doctor-Coat Pen Holder",cat:"Office & Lifestyle",subcat:"Desk Accessories",desc:"A personalised 3D-printed doctor-coat pen holder for clinic desks, doctor gifts and professional workspaces.",price:600,mat:"PLA",stock:null,badge:"Customer favourite",img:"images/doctor-coat-pen-holder.jpg",bulkPrice:450,bulkMinQty:25,features:["Retail reference: ₹600","Bulk reference: ₹450 each from 25 pieces","Personalisation available"]},
+{id:"wall-key-holder",name:"Decorative Wall Key Holder",cat:"Home Decor & Lighting",subcat:"Wall Organisers",desc:"A practical 3D-printed wall-mounted organiser for everyday keys. Ask us about available colours and mounting options.",price:null,mat:"Material on request",stock:null,badge:"Made to order",img:"images/home-wall-key-holder.jpg",features:["Wall-mounted organiser","Colour options on request","Made to order"]},
+{id:"honeycomb-organiser",name:"Honeycomb Display Organiser",cat:"Office & Lifestyle",subcat:"Desk & Display Organisers",desc:"A geometric honeycomb-style organiser and display piece for a tidy desk or creative workspace.",price:null,mat:"Material on request",stock:null,badge:"Made to order",img:"images/honeycomb-display-organizer.png",features:["Honeycomb design","Desk or display use","Ask for size and colour options"]},
+{id:"ring-utility-holders",name:"Ring & Utility Holders",cat:"Home Decor & Lighting",subcat:"Organisers",desc:"Compact 3D-printed holders for rings and small everyday accessories. Enquire for the available designs and sizes.",price:null,mat:"Material on request",stock:null,badge:"Made to order",img:"images/ring-utility-holders.jpg",features:["Small-accessory organisation","Design and colour options","Made to order"]},
+{id:"pendant-lamp",name:"Organic E27 Pendant Lamp",cat:"Home Decor & Lighting",subcat:"Lighting",desc:"An original flowing-form 3D-printed pendant shade designed around an E27 bulb holder. Confirm finish, colour and electrical components before ordering.",price:null,mat:"3D-printed shade",stock:null,badge:"Studio design",shape:"pendant",features:["E27 bulb-holder compatibility","Original organic form","Bulb and electrical fittings confirmed separately"]},
+{id:"tpu-phone-case",name:"Custom TPU Phone Case",cat:"Phone Accessories",subcat:"Protective Cases",desc:"Flexible 3D-printed TPU phone cases made for a specific device. Share the exact phone model so camera, button and port fit can be confirmed before production.",price:null,mat:"TPU 95A",stock:null,badge:"Model-specific",shape:"phonecase",features:["Flexible TPU 95A","Made for the confirmed phone model","Fit and design approved before printing"]},
+{id:"custom-bulk-orders",name:"Custom & Branded Bulk Orders",cat:"Bulk Orders",subcat:"Corporate & Event Orders",desc:"Custom batches for clinics, schools, businesses, events and gifting. A 25-piece doctor-coat pen-holder order is part of our completed studio work. Share your brief and quantity for a quote.",price:null,mat:"Material selected per project",stock:null,badge:"Bulk enquiries",img:"images/doctor-coat-25-piece-order.webp",features:["Personalised and branded batches","Quantity-based quotations","Design and material confirmed per project"]},
+{id:"custom-nameplates",name:"Custom 3D Nameplates & Signage",cat:"Customized Products",subcat:"Nameplates & Signage",desc:"Custom nameplates and signage for homes, clinics, schools and businesses. Enquire with your text, approximate dimensions and preferred colours.",price:null,mat:"Material selected per project",stock:null,badge:"Custom design",shape:"stand",features:["Custom text and dimensions","Colour combinations on request","Single pieces and bulk enquiries"]}
 ];
