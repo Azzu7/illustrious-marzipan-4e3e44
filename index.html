@@ -111,7 +111,7 @@ footer{border-top:1px solid var(--line);padding:30px 5vw;color:var(--m);display:
 <select name="t"><option>I have a 3D file (STL/OBJ/3MF)</option><option>I have an idea / sketch</option><option>Bulk / business order</option></select>
 <select name="m"><option>Material: Not sure</option><option>PLA</option><option>PETG</option><option>ABS/ASA</option><option>TPU (flexible)</option><option>Resin</option></select>
 <input name="q" type="number" min="1" placeholder="Quantity">
-<select name="c"><option>Collect from store</option><option>Deliver to my address</option></select>
+<select name="c"><option>Delivery to my address</option><option>Delivery details to be confirmed</option></select>
 <textarea name="d" rows="4" placeholder="Size, colour, use, deadline..."></textarea>
 <button class="btn w" type="submit">Request Quote on WhatsApp</button><small style="color:var(--m)">Attach your 3D file in the WhatsApp chat after it opens.</small></form></div></div></section>
 
@@ -139,13 +139,13 @@ footer{border-top:1px solid var(--line);padding:30px 5vw;color:var(--m);display:
 <button class="btn w" id="toCo">Checkout</button><br><br><button class="btn g w" id="cx">Continue shopping</button></div>
 <form id="co" style="display:none"><h3>Checkout</h3>
 <input name="n" placeholder="Full name" required><input name="p" placeholder="Phone" required>
-<select name="d" id="dm"><option value="del">Home delivery</option><option value="pick">Store pickup (pay at store)</option></select>
+<input type="hidden" name="d" value="del">
 <textarea name="a" id="ad" rows="3" placeholder="Delivery address with PIN code"></textarea>
 <select name="pay" id="pm"><option>UPI</option><option>Cash on delivery</option></select>
 <p id="upi" style="color:var(--m);font-size:.9rem"></p>
 <button class="btn w" type="submit">Place Order on WhatsApp</button><button type="button" class="btn g w" id="bk">Back</button></form></div>
 
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="in"><div id="mv"></div><div class="t"><small id="mc" style="color:var(--m)"></small><h2 id="mt"></h2><p class="sub" id="md"></p><p><b id="mp" style="font-size:1.4rem;color:var(--a2)"></b></p><p style="color:var(--m)" id="mm"></p><br><button class="btn" id="ma">Add to cart</button> <button class="btn g" id="mx">Close</button></div></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="in"><div id="mv"></div><div class="t"><small id="mc" style="color:var(--m)"></small><h2 id="mt"></h2><p class="sub" id="md"></p><p><b id="mp" style="font-size:1.4rem;color:var(--a2)"></b></p><p style="color:var(--m)" id="mm"></p><p style="color:var(--m);margin-top:12px" id="mf"></p><br><button class="btn" id="ma">Add to cart</button> <button class="btn g" id="mx">Close</button></div></div></div>
 
 <script src="products.js"></script>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script> <!-- LightWidget WIDGET --><script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="https://cdn.lightwidget.com/widgets/7228355b33b75576acd7edb965ab0ac6.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
