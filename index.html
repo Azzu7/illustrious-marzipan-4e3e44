@@ -134,24 +134,158 @@ footer{border-top:1px solid var(--line);padding:30px 5vw;color:var(--m);display:
  .category-shortcuts{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:14px 5vw;scrollbar-width:none}
  .category-shortcuts a{flex:0 0 auto;font-size:.75rem}
 }
+
+/* CRAFTFORGE 3D — light futuristic retail design system */
+:root{--bg:#f4f6f9;--p:#ffffff;--p2:#edf2f7;--line:#e1e7ef;--t:#172033;--m:#66738a;--a:#20bfe5;--a2:#8874dc;--ok:#27856f;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:112px}
+body{background:#f4f6f9!important;color:#172033!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;line-height:1.6}
+.top{background:#eaf8fc!important;color:#37566b!important;border-bottom:1px solid #d8edf3;font-size:.78rem;letter-spacing:.025em;padding:8px}
+.store-header{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:22px;padding:13px 5vw;background:#ffffffed!important;backdrop-filter:blur(16px);border-bottom:1px solid #e6ebf1!important;box-shadow:0 5px 22px #17203308}
+.store-header .logo{font-family:Inter,system-ui,sans-serif!important;font-size:1.16rem!important;font-weight:850!important;letter-spacing:-.055em!important;color:#172033!important;white-space:nowrap}
+.store-header .logo span{color:#20bfe5!important;margin-left:4px}
+.store-header nav{display:flex!important;align-items:center;gap:19px;margin-left:auto;color:#536177!important;font-size:.84rem!important;white-space:nowrap}
+.store-header nav a:hover{color:#078fb5!important}
+.header-search{height:40px;display:flex;align-items:center;gap:8px;padding:0 12px;min-width:185px;max-width:245px;background:#f4f7fa;border:1px solid #e5eaf0;border-radius:11px;color:#77849a}
+.header-search span{font-size:1.35rem;line-height:1}
+.header-search input{width:100%;min-width:0;border:0!important;outline:0;background:transparent!important;padding:8px 0!important;color:#172033!important;font-size:.8rem!important}
+.header-search input::placeholder{color:#8995a7}
+.store-header .cartb{padding:9px 13px!important;border-radius:11px!important;background:#f3f6f9!important;border:1px solid #e2e8ef!important;color:#243149!important;font-size:.8rem!important;white-space:nowrap}
+.store-header .header-whatsapp{background:#e8f8fc!important;border-color:#c9edf5!important;color:#087e9d!important}
+.store-header .cart-button b{background:#172033!important;color:#fff!important}
+.btn,.add{background:#172b42!important;color:#fff!important;border:1px solid #172b42!important;border-radius:11px!important;box-shadow:0 5px 15px #17203312!important;font-weight:700!important;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover,.add:hover{background:#244564!important;transform:translateY(-1px);box-shadow:0 9px 22px #1720331a!important}
+.btn.g{background:#fff!important;color:#25334b!important;border:1px solid #d9e1ea!important;box-shadow:none!important}
+.btn.g:hover{background:#f3f8fb!important;border-color:#a9dce8!important}
+.hero.hero-store{position:relative;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(390px,.95fr);align-items:center;gap:4vw;min-height:550px;padding:66px 7vw 62px!important;overflow:hidden;color:#172033!important;background:linear-gradient(115deg,#f8fbfd 0%,#eff5fa 55%,#f1effb 100%)!important;border-bottom:1px solid #e4eaf0}
+.hero-store:before{content:"";position:absolute;width:570px;height:570px;border-radius:50%;right:3%;top:-24%;background:radial-gradient(circle,#dff5fa 0%,#e8f1fb 48%,#f0effa 70%,transparent 71%);opacity:.8;pointer-events:none}
+.hero-store .hero-copy{position:relative;z-index:2;max-width:610px}
+.hero-store .eyebrow{display:flex;align-items:center;gap:9px;color:#39758b!important;letter-spacing:.14em;font-size:.7rem;font-weight:800;margin-bottom:21px}
+.hero-store .eyebrow-dot{width:8px;height:8px;border-radius:50%;background:#20bfe5;box-shadow:0 0 0 5px #20bfe51b}
+.hero-store h1{font-family:Inter,system-ui,sans-serif!important;font-size:clamp(2.7rem,4.7vw,4.55rem)!important;font-weight:850!important;letter-spacing:-.065em!important;line-height:1.03!important;max-width:650px;margin:0 0 22px!important;color:#172033!important}
+.hero-store h1 em{font-style:normal!important;color:#6d69bd!important}
+.hero-store p{font-size:1rem!important;line-height:1.8!important;color:#58677d!important;max-width:520px;margin:0 0 28px!important}
+.hero-store .row{gap:12px}.hero-store .btn{display:inline-flex;align-items:center;gap:9px;background:#172b42!important;color:#fff!important;border:1px solid #172b42!important;border-radius:11px!important;padding:14px 19px!important}
+.hero-store .btn.g{background:#ffffffb8!important;color:#25334b!important;border:1px solid #d7e0e9!important}
+.hero-store .trust{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px;color:#627188!important;font-size:.76rem!important}
+.hero-products{position:relative;z-index:1;min-height:410px;max-width:620px;width:100%;justify-self:end}
+.hero-product{position:absolute;overflow:hidden;border:1px solid #fff;border-radius:20px;background:#fff!important;box-shadow:0 18px 48px #34496618!important}
+.hero-product img{display:block;width:100%;height:100%;object-fit:contain!important;padding:16px!important;background:#f5f7fa!important}
+.hero-product-main{width:59%;height:355px;left:4%;top:22px;transform:rotate(-2deg)}
+.hero-product-small{width:39%;height:185px;right:0}
+.hero-product-top{top:0;transform:rotate(2deg)}.hero-product-bottom{bottom:0;transform:rotate(-1.5deg)}
+.hero-product-info{position:absolute;bottom:0;left:0;right:0;padding:34px 15px 13px!important;background:linear-gradient(transparent,#14243beF)!important;display:flex;flex-direction:column;gap:3px}
+.hero-product-info span{font-size:.57rem;letter-spacing:.14em;color:#a8ecf7!important;font-weight:850}
+.hero-product-info strong{font-size:.92rem;color:#fff!important}.hero-product-info small{font-size:.67rem;color:#e1eaf2!important}
+.hero-product-small .hero-product-info{padding:26px 12px 10px!important}.hero-product-small .hero-product-info strong{font-size:.8rem}
+.category-shortcuts{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:17px 5vw;background:#fff!important;border-bottom:1px solid #e6ebf1}
+.category-shortcuts a{padding:9px 15px;border:1px solid #e5eaf0;border-radius:10px;color:#46556d!important;font-size:.8rem;text-decoration:none;background:#fff!important;transition:.2s}
+.category-shortcuts a:hover{border-color:#a9dce8;color:#087e9d!important;background:#f2fbfd!important}
+.category-shortcuts span{color:#20a9cb;margin-left:7px}
+section{padding:68px 5vw!important}
+h2{font-family:Inter,system-ui,sans-serif!important;font-size:clamp(1.7rem,3vw,2.25rem)!important;line-height:1.2;font-weight:800!important;letter-spacing:-.045em!important;color:#172033!important}
+.sub{color:#68768b!important;margin:8px 0 25px!important;max-width:760px;font-size:.94rem}
+#shop{background:#f4f6f9!important}
+.catalogue-filters{background:#fff!important;border:1px solid #e2e8ef!important;border-radius:15px!important;padding:17px!important;box-shadow:0 5px 20px #17203306}
+.filter-label,.project-type{color:#75839a!important;font-size:.7rem!important;letter-spacing:.1em}
+.chips{gap:8px}.chip{background:#f5f7fa!important;border:1px solid #e4e9ef!important;color:#43516a!important;padding:8px 14px!important;border-radius:9px!important;font-size:.8rem}
+.chip.on{background:#e5f7fb!important;color:#087e9d!important;border-color:#b7e8f1!important}
+.catalogue-subcats{border-color:#edf0f4!important}
+.bar{margin:17px 0 20px!important}.bar input,.bar select,form input,form select,form textarea{background:#fff!important;border:1px solid #dfe6ee!important;color:#172033!important;border-radius:10px!important;padding:12px 14px!important;font-size:.88rem}
+.bar input::placeholder,form input::placeholder,form textarea::placeholder{color:#8a96a8!important}
+.bar input:focus,form input:focus,form select:focus,form textarea:focus{outline:3px solid #20bfe51c;border-color:#8bd9e8!important}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,245px),1fr))!important;gap:20px!important}
+.card{background:#fff!important;border:1px solid #e4e9ef!important;border-radius:16px!important;box-shadow:0 5px 18px #17203308!important;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);border-color:#c5e8ef!important;box-shadow:0 14px 30px #17203312!important}
+.card .im{height:250px!important;background:#f6f8fa!important;border-bottom:1px solid #edf0f4!important}
+.card img{object-fit:contain!important;padding:14px!important}
+.card .b{padding:17px!important}.card h3{color:#172033!important;font-size:1rem!important;font-weight:750!important}.card small{color:#738097!important}
+.badge{background:#e4f7fa!important;color:#087e9d!important;border-radius:7px!important;font-weight:750!important}
+.low{background:#f2efff!important;color:#6655b2!important}
+.pr b{color:#172b42!important;font-size:1.08rem!important}
+.add{padding:9px 14px!important;border-radius:9px!important}
+.alt{background:#edf2f7!important}
+.two{gap:34px}.box,.step,.project-card{background:#fff!important;border:1px solid #e2e8ef!important;border-radius:16px!important;box-shadow:0 5px 20px #17203307!important}
+.box{padding:25px!important}.steps{gap:14px}.step{padding:21px!important}.step i{color:#0b9dbd!important}
+.project-grid{gap:18px}.project-card img{height:clamp(220px,26vw,330px)!important;object-fit:contain!important;background:#f6f8fa!important}
+.project-copy{padding:19px!important}.project-copy h3{color:#172033!important}.project-copy p{color:#68768b!important}
+.list li{color:#65738a!important}.list li b{color:#26344b!important}
+.faq details{background:#fff!important;border:1px solid #e2e8ef!important;border-radius:12px!important;color:#172033!important}.faq summary{color:#25334b}.faq p{color:#66758b!important}
+.side{background:#fff!important;border-left:1px solid #e2e8ef!important;color:#172033!important;box-shadow:-12px 0 40px #17203312}
+.li{border-color:#e8edf2!important}.qty button{background:#f1f5f8!important;border-color:#dfe6ee!important;color:#172033!important}
+.tot{color:#68768b!important}.tot.f{color:#172033!important}
+.modal{background:#17203370!important;backdrop-filter:blur(5px)}.modal .in{background:#fff!important;border:1px solid #e3e9f0!important;border-radius:18px!important;box-shadow:0 24px 80px #17203330!important}.modal .t{color:#172033!important}.modal .t h2{color:#172033!important}
+#mv{background:#f4f7fa!important}#mv img{object-fit:contain!important}
+.wa{background:#e7f8f3!important;color:#14765f!important;border:1px solid #c9eee3!important;box-shadow:0 6px 18px #17203312!important}
+.toast{background:#14765f!important}
+#delivery{background:#edf2f7!important}
+#contact{background:#f4f6f9!important}
+footer{background:#fff!important;color:#68768b!important;border-color:#e4e9ef!important}
+@media(max-width:1050px){
+ .store-header{gap:12px}.store-header nav{gap:12px;font-size:.78rem!important}
+ .header-search{min-width:150px;max-width:190px}
+}
+@media(max-width:850px){
+ .store-header{display:flex!important;flex-wrap:wrap!important;gap:10px!important;padding:11px 5vw!important}
+ .store-header .logo{display:block!important;order:1!important;font-size:1.08rem!important}
+ .store-header .header-search{order:4!important;flex:1 0 100%!important;max-width:none!important;width:100%!important}
+ .store-header nav{display:flex!important;order:5!important;flex:1 0 100%!important;width:100%!important;overflow-x:auto!important;gap:17px!important;padding:4px 0!important;scrollbar-width:none}
+ .store-header nav a{flex:0 0 auto!important;font-size:.78rem!important}
+ .store-header .header-whatsapp{order:2!important;margin-left:auto!important}
+ .store-header .cart-button{order:3!important;margin-left:0!important}
+ .hero.hero-store{grid-template-columns:1fr!important;gap:24px!important;padding:44px 6vw 35px!important;min-height:0!important}
+ .hero-store h1{font-size:clamp(2.7rem,8vw,4rem)!important}
+ .hero-products{justify-self:center!important;max-width:620px!important;min-height:365px!important}
+ .hero-product-main{height:315px!important}
+ .hero-product-small{height:165px!important}
+ section{padding:54px 5vw!important}
+}
+@media(max-width:560px){
+ .store-header{gap:8px!important}.store-header .logo{font-size:1rem!important}
+ .store-header .header-whatsapp,.store-header .cart-button{padding:8px 10px!important;font-size:.74rem!important}
+ .store-header nav{gap:15px!important}
+ .hero.hero-store{padding:36px 5vw 29px!important}
+ .hero-store h1{font-size:2.55rem!important;letter-spacing:-.055em!important}
+ .hero-store p{font-size:.9rem!important;line-height:1.7!important}
+ .hero-store .row .btn{width:auto!important;flex:1!important;justify-content:center!important;font-size:.78rem!important;padding:12px 10px!important}
+ .hero-store .trust{gap:8px 13px!important;font-size:.68rem!important;margin-top:21px!important}
+ .hero-products{min-height:285px!important}
+ .hero-product-main{width:61%!important;height:245px!important;left:1%!important;top:16px!important}
+ .hero-product-small{width:39%!important;height:130px!important}
+ .hero-product-info{padding:27px 10px 9px!important}.hero-product-info strong{font-size:.77rem!important}
+ .hero-product-info small{font-size:.56rem!important}.hero-product-small .hero-product-info strong{font-size:.68rem!important}
+ .category-shortcuts{justify-content:flex-start!important;flex-wrap:nowrap!important;overflow-x:auto!important;padding:13px 5vw!important;scrollbar-width:none}
+ .category-shortcuts a{flex:0 0 auto!important;font-size:.73rem!important}
+ .card .im{height:205px!important}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:11px!important}
+ .card .b{padding:12px!important}.card h3{font-size:.88rem!important}
+ .pr{gap:5px;align-items:flex-start;flex-direction:column}.add{width:100%}
+ .project-grid{grid-template-columns:1fr!important}
+ .modal .in{grid-template-columns:1fr!important}.modal .t{padding:20px!important}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
 </style></head><body>
 <div class="top" id="topbar"></div>
-<header><a class="logo" href="#">CRAFTFORGE<span> 3D</span></a>
-<nav><a href="#shop">Shop</a><a href="#projects">Projects</a><a href="#custom">Custom Orders</a><a href="#delivery">Delivery</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
-<a class="cartb header-whatsapp" id="hcall" href="#contact" style="margin-left:0">WhatsApp us</a><button class="cartb" id="openCart">Cart<b id="cc">0</b></button></header>
+<header class="store-header">
+  <a class="logo" href="#" aria-label="CRAFTFORGE 3D home">CRAFTFORGE<span>3D</span></a>
+  <nav aria-label="Main navigation"><a href="#shop">Shop</a><a href="#projects">Featured</a><a href="#custom">Custom orders</a><a href="#delivery">Delivery</a><a href="#faq">Help</a></nav>
+  <div class="header-search"><span aria-hidden="true">⌕</span><input id="q" type="search" aria-label="Search products" placeholder="Search products and designs"></div>
+  <a class="cartb header-whatsapp" id="hcall" href="#contact">WhatsApp</a>
+  <button class="cartb cart-button" id="openCart" aria-label="Open shopping cart">Bag <b id="cc">0</b></button>
+</header>
 
 <section class="hero hero-store" aria-label="CRAFTFORGE 3D online store">
   <div class="hero-copy">
-    <div class="eyebrow"><span class="eyebrow-dot"></span> CRAFTFORGE 3D · ONLINE STORE</div>
-    <h1>Make room for <em>the extraordinary.</em></h1>
-    <p>Discover thoughtfully designed 3D-printed decor, personalised gifts and clever everyday accessories. Pick a favourite or create something uniquely yours.</p>
-    <div class="row"><a class="btn" href="#shop">Shop the collection <span aria-hidden="true">→</span></a><a class="btn g" href="#custom">Create your own</a></div>
-    <div class="trust"><span>✦ Made to order</span><span>✦ Personalised for you</span><span>✦ Bulk orders welcome</span></div>
+    <div class="eyebrow"><span class="eyebrow-dot"></span> THE CRAFTFORGE COLLECTION</div>
+    <h1>Designed to delight.<br><em>Made to be yours.</em></h1>
+    <p>Discover original 3D-printed decor, personalised gifts and clever everyday objects. Find a design you love, or bring your own idea to life.</p>
+    <div class="row"><a class="btn" href="#shop">Explore the collection <span aria-hidden="true">→</span></a><a class="btn g" href="#custom">Create something custom</a></div>
+    <div class="trust"><span>✦ Thoughtful original designs</span><span>✦ Made to order</span><span>✦ Personalisation available</span></div>
   </div>
-  <div class="hero-products" aria-label="Featured 3D printed products">
+  <div class="hero-products" aria-label="Featured products">
     <div class="hero-product hero-product-main">
       <img src="images/doctor-coat-pen-holder.jpg" alt="Personalised doctor coat pen holder">
-      <div class="hero-product-info"><span>BESTSELLER</span><strong>Personalised desk gifts</strong><small>Thoughtful details for every workspace</small></div>
+      <div class="hero-product-info"><span>BESTSELLER</span><strong>Personalised desk gifts</strong><small>Little details. Big personality.</small></div>
     </div>
     <div class="hero-product hero-product-small hero-product-top">
       <img src="images/personalized-name-keychains.jpg" alt="Personalised 3D printed name keychains">
@@ -161,7 +295,6 @@ footer{border-top:1px solid var(--line);padding:30px 5vw;color:var(--m);display:
       <img src="images/honeycomb-display-organizer.png" alt="Honeycomb display organiser">
       <div class="hero-product-info"><span>DESIGN OBJECTS</span><strong>Desk &amp; display</strong></div>
     </div>
-    <div class="hero-floating-note"><span class="spark">✳</span><span><b>Your idea, printed.</b><small>Custom 3D design studio</small></span></div>
   </div>
 </section>
 <div class="category-shortcuts" aria-label="Shop categories">
@@ -181,13 +314,13 @@ footer{border-top:1px solid var(--line);padding:30px 5vw;color:var(--m);display:
     <div class="chips" id="subchips" role="group" aria-labelledby="subcategory-label"></div>
   </div>
 </div>
-<div class="bar"><input id="q" type="search" aria-label="Search products" placeholder="Search products..."><select id="sort" aria-label="Sort products" hidden><option value="">Sort: Featured</option><option value="pa">Price: Low to High</option><option value="pd">Price: High to Low</option></select></div>
+<div class="bar"><select id="sort" aria-label="Sort products" hidden><option value="">Sort: Featured</option><option value="pa">Price: Low to High</option><option value="pd">Price: High to Low</option></select></div>
 <div class="grid" id="grid"></div></section>
 
 <section id="projects" class="alt"><h2>Customer favourites &amp; recent creations</h2><p class="sub">A look at selected CraftForge products and completed customer work.</p><div class="project-grid"><article class="project-card"><img src="images/doctor-coat-25-piece-order.webp" alt="Completed 25-piece doctor-coat pen holder order" loading="lazy"><div class="project-copy"><span class="project-type">Bulk order</span><h3>Doctor-Coat Desk Gifts</h3><p>A completed 25-piece personalised pen-holder order for professional gifting.</p><a class="btn g" href="#custom">Enquire about bulk orders</a></div></article><article class="project-card"><img src="images/bg-gauss-electric-mobility-project.jpg" alt="Gauss electric mobility project" loading="lazy"><div class="project-copy"><span class="project-type">Project work</span><h3>Gauss Electric Mobility</h3><p>Selected project work from the CraftForge 3D design and printing studio.</p><a class="btn g" href="#custom">Discuss a project</a></div></article><article class="project-card"><img src="images/personalized-name-keychains.jpg" alt="Personalised 3D printed name keychains" loading="lazy"><div class="project-copy"><span class="project-type">Personalised products</span><h3>Custom Name Keychains</h3><p>Small personalised pieces produced with custom text and colour choices.</p><a class="btn g" href="#shop">Browse products</a></div></article></div></section>
 
 <section id="custom" class="alt"><div class="two"><div><h2>Custom 3D Printing</h2><p class="sub">Have an STL file or just an idea? We'll print it, or design it for you.</p>
-<ul class="list"><li><b>Print your file:</b> send your STL/3MF/OBJ, we quote by material and size.</li><li><b>We design it:</b> from a sketch, photo or measurements.</li><li><b>Bulk and business:</b> branded items, prototypes, spare parts.</li><li><b>Order online or offline:</b> submit here, on WhatsApp, or walk into the store.</li></ul></div>
+<ul class="list"><li><b>Print your file:</b> send your STL/3MF/OBJ, we quote by material and size.</li><li><b>We design it:</b> from a sketch, photo or measurements.</li><li><b>Bulk and business:</b> branded items, prototypes, spare parts.</li><li><b>Easy online ordering:</b> share your requirements online or on WhatsApp.</li></ul></div>
 <div class="box"><form id="cf"><input name="n" placeholder="Your name" required><input name="p" placeholder="Phone / WhatsApp" required>
 <select name="t"><option>I have a 3D file (STL/OBJ/3MF)</option><option>I have an idea / sketch</option><option>Bulk / business order</option></select>
 <select name="m"><option>Material: Not sure</option><option>PLA</option><option>PETG</option><option>ABS/ASA</option><option>TPU (flexible)</option><option>Resin</option></select>
