@@ -150,18 +150,19 @@ footer{border-top:1px solid var(--line);padding:30px 5vw;color:var(--m);display:
 <script src="products.js"></script>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script> <!-- LightWidget WIDGET --><script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="https://cdn.lightwidget.com/widgets/7228355b33b75576acd7edb965ab0ac6.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
 <script type="module"> 
-const $=id=>document.getElementById(id),P=window.PRODUCTS,R=n=>'\u20B9'+n.toLocaleString('en-IN');
-const S={address:$('sa').textContent,hours:$('sh').textContent,phone:$('sp').textContent,...window.STORE};
-S.whatsapp ||= S.phone.replace(/\D/g,'');
-S.mapLink ||= 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(S.address);
-const enquiryLink=subject=>`https://wa.me/${S.whatsapp}?text=`+encodeURIComponent(`Hello CraftForge 3D, I'd like a quote for ${subject}. Please share the available options and pricing.`);
+const $=id=>document.getElementById(id),P=window.PRODUCTS,R=n=>'\\u20B9'+n.toLocaleString('en-IN');
+const S={phone:'+91 86045 11539',...(window.STORE||{})};
+S.whatsapp ||= S.phone.replace(/\\D/g,'');
+const enquiryLink=subject=>'https://wa.me/'+S.whatsapp+'?text='+encodeURIComponent('Hello CRAFTFORGE 3D, I would like a quote for '+subject+'. Please share the available options and pricing.');
 const quoteProduct=product=>window.open(enquiryLink(product.name),'_blank','noopener');
 document.querySelectorAll('[data-enquiry]').forEach(link=>{link.href=enquiryLink(link.dataset.enquiry);link.target='_blank';link.rel='noopener'});
-$('topbar').textContent=`${S.freeShippingAbove==null?'':`Free delivery above ${R(S.freeShippingAbove)} | `}Visit our store in Mohammadabad Gohna, Mau | Custom prints on order`;
-$('hcall').href='tel:+'+S.whatsapp;$('wa').href=`https://wa.me/${S.whatsapp}`;$('sa').textContent=S.address;$('sh').textContent=S.hours;$('sp').textContent=S.phone;$('sm').href=S.mapLink;
-const tel='tel:+'+S.whatsapp;$('ca').textContent=S.address;$('ch').textContent=S.hours;$('cp').textContent=S.phone;$('cp').href=tel;$('cc2').href=tel;$('cw').href='https://wa.me/'+S.whatsapp;$('cm').href=S.mapLink;$('fa').textContent=S.address;$('fp').textContent=S.phone;$('fp').href=tel;
+$('topbar').textContent='Original 3D-printed products · Personalised designs · Made to order';
+const tel='tel:+'+S.whatsapp;
+$('hcall').href=tel;$('wa').href='https://wa.me/'+S.whatsapp;
+$('cp').textContent=S.phone;$('cp').href=tel;$('cc2').href=tel;$('cw').href='https://wa.me/'+S.whatsapp;
+$('fp').textContent=S.phone;$('fp').href=tel;
 if(S.email){$('cem').style.display='list-item';$('ce').textContent=S.email;$('ce').href='mailto:'+S.email}
-$('upi').textContent=S.upi?`Pay via UPI to ${S.upi} after placing the order. Share the screenshot on WhatsApp.`:'Confirm any payment details with us on WhatsApp.';
+$('upi').textContent=S.upi?'Payment instructions will be shared on WhatsApp after order confirmation.':'Payment method and instructions are confirmed on WhatsApp before payment.';
 let THREE;
 const colors={PLA:0x3a3e45,PETG:0x7b8591,Resin:0x565c66,TPU:0x9aa1ab,Metal:0xb5b9c0,White:0xf4f5f6,'ABS/ASA':0x4a4f57};
 const lathe=a=>new THREE.LatheGeometry(a.map(p=>new THREE.Vector2(p[0],p[1])),48);
