@@ -173,7 +173,9 @@ gear:()=>{const s=new THREE.Shape(),n=16;for(let i=0;i<n*2;i++){const a=i/(n*2)*
 stand:()=>{const s=new THREE.Shape();s.moveTo(-1,-.6);s.lineTo(1,-.6);s.lineTo(1,-.3);s.lineTo(.1,.9);s.lineTo(-.1,.9);s.lineTo(-1,-.3);s.closePath();return new THREE.ExtrudeGeometry(s,{depth:.5,bevelEnabled:true,bevelSize:.05,bevelThickness:.05}).center()},
 planter:()=>new THREE.CylinderGeometry(.9,.6,1.3,6),ring:()=>new THREE.TorusGeometry(.8,.28,24,64),cube:()=>new THREE.BoxGeometry(1.4,1.4,1.4),
 pipe:()=>new THREE.CylinderGeometry(.5,.5,1.8,32),crystal:()=>new THREE.OctahedronGeometry(1),egg:()=>new THREE.IcosahedronGeometry(1,1),
-clip:()=>new THREE.TorusGeometry(.7,.3,6,5),bracket:()=>new THREE.CapsuleGeometry(.4,1.2,8,24)};
+clip:()=>new THREE.TorusGeometry(.7,.3,6,5),bracket:()=>new THREE.CapsuleGeometry(.4,1.2,8,24),
+pendant:()=>lathe([[.08,-1],[.55,-.9],[.92,-.35],[.82,.2],[.55,.65],[.22,1],[.14,.82],[.42,.5],[.65,.12],[.72,-.32],[.4,-.72],[.08,-.8]]),
+phonecase:()=>{const s=new THREE.Shape(),w=.72,h=1.28,r=.14;s.moveTo(-w+r,-h);s.lineTo(w-r,-h);s.quadraticCurveTo(w,-h,w,-h+r);s.lineTo(w,h-r);s.quadraticCurveTo(w,h,w-r,h);s.lineTo(-w+r,h);s.quadraticCurveTo(-w,h,-w,h-r);s.lineTo(-w,-h+r);s.quadraticCurveTo(-w,-h,-w+r,-h);return new THREE.ExtrudeGeometry(s,{depth:.13,bevelEnabled:true,bevelSegments:3,steps:1,bevelSize:.035,bevelThickness:.035}).center()}};
 function mk(canvas,shape,mat,auto=true){
  const r=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,50);cam.position.set(0,.4,4.6);
@@ -263,7 +265,8 @@ function openM(p,trigger){
  modalTrigger=trigger;
  $('modal').classList.add('open');$('mc').textContent=productLabel(p);$('mt').textContent=p.name;$('md').textContent=p.desc;
  $('mp').textContent=p.price==null?'Request a quote':R(p.price);
- $('mm').textContent=p.stock===0?'Sold out':p.price==null?'Confirm sizes, materials and availability when you enquire.':(p.stock===null?'Made to order':`In stock (${p.stock})`)+(p.bulkPrice?` · Bulk ${p.bulkMinQty}+ pieces: ${R(p.bulkPrice)} each`:'' );
+ $('mm').textContent=p.stock===0?'Sold out':p.stock===null?'Made to order · Confirm availability and delivery before ordering':`In stock (${p.stock})`;
+ $('mf').textContent=(p.features||[]).join(' · ')+(p.bulkPrice?` · Bulk ${p.bulkMinQty}+ pieces: ${R(p.bulkPrice)} each`:'');
  stopModalMedia?.();stopModalMedia=media($('mv'),p,false);
  $('ma').disabled=p.stock===0;
  $('ma').textContent=p.stock===0?'Sold out':p.price==null?'Request quote on WhatsApp':'Add to cart';
@@ -281,7 +284,7 @@ $('modal').onkeydown=event=>{
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',1800)}
 function add(id){const p=P.find(x=>x.id===id),it=cart.find(x=>x.id===id);if(!canOrder(p))return;if(it){if(p.stock===null||it.q<p.stock)it.q++}else cart.push({id,q:1});save();toast('Added to cart')}
 function save(){localStorage.setItem('f3d_cart',JSON.stringify(cart));draw()}
-function totals(){const st=cart.reduce((a,i)=>a+P.find(p=>p.id===i.id).price*i.q,0);const pick=$('dm').value==='pick';const sh=!cart.length||pick||st>=S.freeShippingAbove?0:S.shipping??null;return{st,sh,gt:st+(sh??0)}}
+function totals(){const st=cart.reduce((a,i)=>a+P.find(p=>p.id===i.id).price*i.q,0);const sh=!cart.length?0:(S.freeShippingAbove!=null&&st>=S.freeShippingAbove?0:S.shipping??null);return{st,sh,gt:st+(sh??0)}}
 const deliveryText=shipping=>shipping==null?'Confirm on WhatsApp':shipping?R(shipping):'Free';
 function draw(){$('cc').textContent=cart.reduce((a,i)=>a+i.q,0);
  $('cl').innerHTML=cart.length?cart.map(i=>{const p=P.find(x=>x.id===i.id);return`<div class="li"><div><b>${p.name}</b><br><small style="color:var(--m)">${R(p.price)} · ${p.mat}</small></div><div class="qty"><button data-d="-1" data-i="${i.id}">-</button> ${i.q} <button data-d="1" data-i="${i.id}">+</button></div></div>`}).join(''):'<p class="sub">Your cart is empty.</p>';
@@ -291,9 +294,8 @@ draw();
 $('openCart').onclick=()=>$('cart').classList.add('open');$('cx').onclick=()=>$('cart').classList.remove('open');
 $('toCo').onclick=()=>{if(!cart.length)return toast('Cart is empty');$('cs').style.display='none';$('cl').style.display='none';$('co').style.display='grid'};
 $('bk').onclick=()=>{$('co').style.display='none';$('cs').style.display='block';$('cl').style.display='block'};
-$('dm').onchange=()=>{const pk=$('dm').value==='pick';$('ad').style.display=pk?'none':'block';$('pm').innerHTML=pk?'<option>Pay at store</option><option>UPI</option>':'<option>UPI</option><option>Cash on delivery</option>';draw()};
 $('cf').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const msg='Custom enquiry for CRAFTFORGE 3D\\nName: '+f.get('n')+'\\nPhone: '+f.get('p')+'\\nRequirement: '+f.get('t')+'\\nMaterial: '+f.get('m')+'\\nQuantity: '+(f.get('q')||'To be discussed')+'\\nFulfilment: '+f.get('c')+'\\nDetails: '+(f.get('d')||'Not specified')+'\\n\\nI can share reference images or 3D files in this chat.';window.open('https://wa.me/'+S.whatsapp+'?text='+encodeURIComponent(msg),'_blank','noopener')};
-$('co').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),t=totals(),pk=f.get('d')==='pick';
+$('co').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),t=totals(),pk=false;
  if(!pk&&!f.get('a').trim())return toast('Please enter delivery address');
  const lines=cart.map(i=>{const p=P.find(x=>x.id===i.id);return`- ${p.name} x${i.q} = ${R(p.price*i.q)}`}).join('\n');
  const id='F3D'+Date.now().toString().slice(-6);
